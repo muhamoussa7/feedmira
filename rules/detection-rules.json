@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-11-23.2",
+  "revision": "2026-11-23.4",
   "platforms": {
     "facebook": {
       "selectors": {
@@ -39,6 +39,24 @@
         ],
         "birthdays": [
           "[data-pagelet=\"RightRail\"] div:has(> div > div > div > a[href*=\"/events/birthdays\"])"
+        ],
+        "reactionCounts": [
+          "[role=\"article\"] [aria-label=\"See who reacted to this\"] [aria-hidden=\"true\"]",
+          "[role=\"article\"] span[aria-label$=\" reactions\"] > span:last-child"
+        ],
+        "commentCounts": [
+          "[role=\"article\"] [aria-label$=\" comments\"]",
+          "[role=\"article\"] [aria-label=\"1 comment\"]",
+          "[role=\"article\"] [aria-label$=\" shares\"]",
+          "[role=\"article\"] [aria-label=\"1 share\"]"
+        ],
+        "viewCounts": [
+          "[role=\"article\"] [aria-label$=\" views\"]",
+          "[role=\"article\"] [aria-label=\"1 view\"]"
+        ],
+        "followerCounts": [
+          "[role=\"article\"] [aria-label$=\" followers\"]",
+          "[role=\"article\"] [aria-label=\"1 follower\"]"
         ]
       }
     },
@@ -87,6 +105,22 @@
         "promo": [
           ".artdeco-card.feed-follows-module",
           ".feed-follows-module"
+        ],
+        "reactionCounts": [
+          ".social-details-social-counts__reactions-count",
+          ".social-details-social-counts__social-proof-fallback-number"
+        ],
+        "commentCounts": [
+          ".social-details-social-counts__comments",
+          ".social-details-social-counts__item--right-aligned"
+        ],
+        "viewCounts": [
+          ".ca-entry-point__num-views",
+          ".analytics-entry-point",
+          ".update-components-linkedin-video__views"
+        ],
+        "followerCounts": [
+          ".update-components-actor__description"
         ]
       }
     },
@@ -121,6 +155,21 @@
         "threads": [
           "a[href*=\"threads.net\"]",
           "a[href*=\"threads.com\"]"
+        ],
+        "reactionCounts": [
+          "article a[href$=\"/liked_by/\"]"
+        ],
+        "commentCounts": [
+          "article a[href$=\"/comments/\"]",
+          "article a[href*=\"/comments/\"][role=\"link\"]"
+        ],
+        "viewCounts": [
+          "article [aria-label$=\" views\"]",
+          "article [aria-label$=\" plays\"]"
+        ],
+        "followerCounts": [
+          "a[href$=\"/followers/\"] span[title]",
+          "a[href$=\"/followers/\"] > span:first-child"
         ]
       }
     },
@@ -161,8 +210,100 @@
         ],
         "grokButton": [
           "[aria-label=\"Grok actions\"]"
+        ],
+        "reactionCounts": [
+          "article[data-testid=\"tweet\"] [data-testid=\"like\"] [data-testid=\"app-text-transition-container\"]",
+          "article[data-testid=\"tweet\"] [data-testid=\"unlike\"] [data-testid=\"app-text-transition-container\"]"
+        ],
+        "commentCounts": [
+          "article[data-testid=\"tweet\"] [data-testid=\"reply\"] [data-testid=\"app-text-transition-container\"]",
+          "article[data-testid=\"tweet\"] [data-testid=\"retweet\"] [data-testid=\"app-text-transition-container\"]",
+          "article[data-testid=\"tweet\"] [data-testid=\"unretweet\"] [data-testid=\"app-text-transition-container\"]"
+        ],
+        "viewCounts": [
+          "article[data-testid=\"tweet\"] a[href*=\"/analytics\"] [data-testid=\"app-text-transition-container\"]"
+        ],
+        "followerCounts": [
+          "a[href$=\"/followers\"] > span:first-child",
+          "a[href$=\"/verified_followers\"] > span:first-child",
+          "a[href$=\"/following\"] > span:first-child"
         ]
       }
+    },
+    "youtube": {
+      "selectors": {
+        "tile": "ytd-rich-item-renderer, ytd-video-renderer, ytd-grid-video-renderer, ytd-compact-video-renderer, ytd-compact-playlist-renderer, ytd-compact-radio-renderer, ytd-playlist-renderer, yt-lockup-view-model",
+        "adSlot": "ytd-ad-slot-renderer, ytd-display-ad-renderer, ytd-promoted-sparkles-web-renderer, ytd-promoted-video-renderer, ytd-search-pyv-renderer, ytd-in-feed-ad-layout-renderer, ytd-banner-promo-renderer",
+        "shelf": "ytd-reel-shelf-renderer, ytd-rich-shelf-renderer, grid-shelf-view-model",
+        "title": "#video-title, .ytLockupMetadataViewModelTitle, a#video-title-link",
+        "channel": "ytd-channel-name #text, ytd-channel-name a",
+        "channelMeta": ".ytContentMetadataViewModelMetadataText",
+        "badge": "badge-shape, ytd-badge-supported-renderer, yt-badge-supported-renderer, .ytBadgeShapeText, ad-badge-view-model",
+        "videoLink": "a[href*=\"/watch?v=\"], a[href*=\"/shorts/\"]",
+        "shortsLink": "a[href*=\"/shorts/\"]",
+        "shortsTile": "ytm-shorts-lockup-view-model, ytm-shorts-lockup-view-model-v2, ytd-reel-item-renderer",
+        "shortsOverlay": "ytd-thumbnail-overlay-time-status-renderer[overlay-style=\"SHORTS\"]",
+        "playlistLink": "a[href*=\"list=\"], a[href*=\"/playlist?\"]",
+        "liveOverlay": "ytd-thumbnail-overlay-time-status-renderer[overlay-style=\"LIVE\"], .badge-style-type-live-now",
+        "progress": "ytd-thumbnail-overlay-resume-playback-renderer #progress, .ytThumbnailOverlayProgressBarHostWatchedProgressBarSegment",
+        "thumbnail": "ytd-thumbnail img, yt-thumbnail-view-model img"
+      },
+      "elementSelectors": {
+        "shortsShelf": [
+          "ytd-reel-shelf-renderer",
+          "ytd-rich-shelf-renderer[is-shorts]"
+        ],
+        "shortsTab": [
+          "ytd-guide-entry-renderer:has(a[href^=\"/shorts\"])",
+          "ytd-mini-guide-entry-renderer:has(a[href^=\"/shorts\"])",
+          "yt-chip-cloud-chip-renderer:has(a[href^=\"/shorts\"])"
+        ],
+        "explore": [
+          "ytd-guide-section-renderer:has(a[href=\"/feed/trending\"])",
+          "ytd-guide-entry-renderer:has(a[href=\"/feed/explore\"])"
+        ],
+        "comments": [
+          "ytd-comments#comments"
+        ],
+        "endScreen": [
+          ".ytp-ce-element",
+          ".ytp-endscreen-content",
+          ".ytp-ce-covering-overlay"
+        ]
+      }
+    },
+    "reddit": {
+      "selectors": {
+        "post": "shreddit-post, shreddit-ad-post",
+        "postWrapper": "article",
+        "adPost": "shreddit-ad-post",
+        "cell": "shreddit-feed > :not(article):not(hr):not(shreddit-ad-post):not(faceplate-loader):not(faceplate-partial):not(faceplate-batch)",
+        "body": "[slot=\"text-body\"]",
+        "creditBar": "[id^=\"feed-post-credit-bar\"], [slot=\"credit-bar\"]",
+        "nsfw": "shreddit-post[nsfw], shreddit-post[is-nsfw]",
+        "nsfwMark": "rpl-tooltip[content=\"NSFW\"], [aria-label=\"NSFW\"], [data-testid=\"nsfw-tag\"]",
+        "communityLink": "a[href^=\"/r/\"]",
+        "image": "shreddit-post img[src*=\"redd.it\"], shreddit-post faceplate-img",
+        "feed": "shreddit-feed"
+      },
+      "elementSelectors": {
+        "sidebarAds": [
+          "shreddit-sidebar-ad"
+        ]
+      }
+    },
+    "threads": {
+      "selectors": {
+        "post": "div[data-pressable-container=\"true\"]",
+        "cell": "[data-pagelet]",
+        "authorLink": "a[href^=\"/@\"]",
+        "postLink": "a[href*=\"/post/\"]",
+        "text": "span[dir=\"auto\"]",
+        "time": "time[datetime]",
+        "image": "img[src*='cdninstagram'], img[src*='fbcdn']",
+        "homeTabs": "[role=\"tablist\"] [role=\"tab\"]"
+      },
+      "elementSelectors": {}
     }
   },
   "labels": {
@@ -298,6 +439,54 @@
       "replied to this",
       "commented",
       "replied"
+    ],
+    "live": [
+      "live",
+      "live now",
+      "en direct",
+      "en vivo",
+      "ao vivo",
+      "in diretta",
+      "live-ubertragung",
+      "مباشر",
+      "بث مباشر"
+    ],
+    "membersOnly": [
+      "members only",
+      "members first",
+      "membership",
+      "reserve aux membres",
+      "solo para miembros",
+      "nur fur mitglieder",
+      "للاعضاء فقط"
+    ],
+    "nsfw": [
+      "nsfw",
+      "18+",
+      "mature"
+    ],
+    "recommended": [
+      "popular on reddit",
+      "popular near you",
+      "popular in your area",
+      "recommended for you",
+      "because you visited this community",
+      "because you've shown interest in a similar community",
+      "because you viewed a similar post"
+    ],
+    "communitySuggestion": [
+      "suggested communities",
+      "communities you might like",
+      "communities you may like",
+      "recommended communities",
+      "popular communities",
+      "communities near you"
+    ],
+    "suggestedThreads": [
+      "threads you may like",
+      "threads you might like",
+      "suggested threads",
+      "more threads you may like"
     ]
   }
 }

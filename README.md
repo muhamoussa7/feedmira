@@ -1,6 +1,6 @@
-# FeedMira: filter Facebook, LinkedIn, Instagram and X
+# FeedMira: filter Facebook, LinkedIn, Instagram, X, YouTube, Reddit and Threads
 
-FeedMira is a Chrome extension that cleans up social media feeds. It hides ads, "suggested for you" posts, reels, engagement bait and posts that match your own keywords or rules, on Facebook, LinkedIn, Instagram and X. Everything runs in the browser, and no post you see is sent anywhere.
+FeedMira is a Chrome extension that cleans up social media feeds. It hides ads, "suggested for you" posts, reels, engagement bait and posts that match your own keywords or rules, on Facebook, LinkedIn, Instagram and X, and optionally on YouTube, Reddit and Threads. Everything runs in the browser. The only feature that can send post text off the device is AI filtering, which is off until you choose a provider.
 
 The source code is private. This repository holds the project overview, the privacy policy and the detection rules file that installed copies of the extension download.
 
@@ -18,6 +18,10 @@ Feeds mix posts from people you follow with ads, suggestions, reels and posts ot
 - Opens each feed in chronological order if you ask it to: Following on X and Instagram, Most Recent on Facebook, Recent on LinkedIn.
 - Shows a counter of what it filtered on the page. Each entry says why it was filtered, and has a button to always show that author and a link to the filter that matched.
 - Keeps a list of what it filtered today, viewable from the toolbar popup.
+- Optional AI filters: describe what you don't want to see in plain words, such as "posts about crypto trading", and Chrome's built-in model or your own Anthropic or OpenAI-compatible key decides. Off by default, with a daily limit.
+- Mutes that end after 1, 7 or 30 days, switches that hide like, view and follower counts, and an option to collapse posts you have already seen.
+- On YouTube, hides Shorts, sponsored and already-watched videos. On Reddit, promoted and recommended posts and muted communities. On Threads, suggestions, reposts and quote posts.
+- Optional settings sync through your Chrome account, and filters you can share as a file or a short code.
 
 ## Product decisions
 
