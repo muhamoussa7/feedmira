@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-11-23.5",
+  "revision": "2026-11-23.6",
   "platforms": {
     "facebook": {
       "selectors": {
@@ -13,7 +13,7 @@
         "adAttribution": "a[attributionsrc*=\"privacy_sandbox\"], a[attributionsrc*=\"/ads/\"]",
         "profileName": "[data-ad-rendering-role=\"profile_name\"]",
         "actions": "[data-ad-rendering-role=\"like_button\"], [data-ad-rendering-role=\"comment_button\"], [aria-label=\"Like\"], [aria-label=\"Leave a comment\"]",
-        "adHeaderLink": "a[target=\"_blank\"][href^=\"/?\"], a[target=\"_blank\"][href^=\"https://www.facebook.com/?\"], a[target=\"_blank\"][href=\"/\"]",
+        "adHeaderLink": "a[target=\"_blank\"][href]",
         "sponsoredAria": "[aria-label=\"Sponsored\"], [aria-label=\"مُموَّل\"], [aria-label=\"Gesponsert\"], [aria-label=\"Patrocinado\"]",
         "reelLink": "a[href*=\"/reel/\"], a[href*=\"/reels/\"]",
         "postLink": "a[href*=\"/posts/\"], a[href*=\"/permalink\"], a[href*=\"/videos/\"], a[href*=\"/photo\"], a[href*=\"story_fbid\"]",
