@@ -1,0 +1,303 @@
+{
+  "schemaVersion": 1,
+  "revision": "2026-11-23.2",
+  "platforms": {
+    "facebook": {
+      "selectors": {
+        "feed": "[role=\"feed\"]",
+        "article": "[role=\"article\"]",
+        "text": "[data-ad-preview=\"message\"], [data-ad-comet-preview=\"message\"], div[data-ad-rendering-role=\"story_message\"]",
+        "author": "[data-ad-rendering-role=\"profile_name\"] a, h2 a, h3 a, h4 a",
+        "header": "[data-ad-rendering-role=\"profile_name\"], h2, h3, h4",
+        "adLink": "a[href*=\"/ads/about\"], a[href*=\"/ads/preferences\"]",
+        "adAttribution": "a[attributionsrc*=\"privacy_sandbox\"], a[attributionsrc*=\"/ads/\"]",
+        "profileName": "[data-ad-rendering-role=\"profile_name\"]",
+        "actions": "[data-ad-rendering-role=\"like_button\"], [data-ad-rendering-role=\"comment_button\"], [aria-label=\"Like\"], [aria-label=\"Leave a comment\"]",
+        "sponsoredAria": "[aria-label=\"Sponsored\"], [aria-label=\"مُموَّل\"], [aria-label=\"Gesponsert\"], [aria-label=\"Patrocinado\"]",
+        "reelLink": "a[href*=\"/reel/\"], a[href*=\"/reels/\"]",
+        "postLink": "a[href*=\"/posts/\"], a[href*=\"/permalink\"], a[href*=\"/videos/\"], a[href*=\"/photo\"], a[href*=\"story_fbid\"]",
+        "images": "img[src*=\"scontent\"], img[src*=\"fbcdn\"]"
+      },
+      "elementSelectors": {
+        "stories": [
+          "[data-pagelet=\"Stories\"]",
+          "[aria-label=\"Stories\"][role=\"region\"]",
+          "[aria-label=\"Stories\"][role=\"list\"]"
+        ],
+        "reelsShelf": [
+          "[data-pagelet=\"Reels\"]",
+          "[aria-label=\"Reels\"][role=\"region\"]"
+        ],
+        "composer": [
+          "[data-pagelet=\"FeedComposer\"]",
+          "[aria-label=\"Create a post\"][role=\"region\"]"
+        ],
+        "rightRailAds": [
+          "[data-pagelet=\"RightRail\"] > div > div:has(a[href*=\"/ads/about\"])",
+          "[data-pagelet=\"RightRail\"] div:has(> a[href*=\"/ads/about\"])",
+          "[data-pagelet=\"RightRail\"] [aria-label=\"Sponsored\"]"
+        ],
+        "birthdays": [
+          "[data-pagelet=\"RightRail\"] div:has(> div > div > div > a[href*=\"/events/birthdays\"])"
+        ]
+      }
+    },
+    "linkedin": {
+      "selectors": {
+        "post": "div.feed-shared-update-v2,div[data-urn^=\"urn:li:activity:\"],div[data-id^=\"urn:li:activity:\"],div[data-urn^=\"urn:li:ugcPost:\"]",
+        "viewPost": "[data-view-name=\"feed-full-update\"]",
+        "menu": "button[aria-label^=\"Open control menu for post\"], button[aria-label^=\"Open control menu\"]",
+        "social": "button[aria-label^=\"React\"], button[aria-label^=\"Reaction button\"], button[aria-label=\"Like\"], button[aria-label=\"Comment\"], button[aria-label^=\"Repost\"], button[aria-label^=\"Send in a private message\"]",
+        "text": ".update-components-text,.feed-shared-text,.feed-shared-update-v2__description,[data-testid=\"expandable-text-box\"],[data-view-name=\"feed-commentary\"]",
+        "actorName": ".update-components-actor__title,.update-components-actor__name,.update-components-actor__single-line-truncate",
+        "actorLink": "a.update-components-actor__meta-link, a.update-components-actor__container-link, a.update-components-actor__image",
+        "actorSub": ".update-components-actor__sub-description, .update-components-actor__description",
+        "header": ".update-components-header__text-view, .update-components-header, .feed-shared-update-v2__header",
+        "images": ".update-components-image img, .update-components-linkedin-video__container img, .feed-shared-image img",
+        "article": ".update-components-article, a.app-aware-link[href*=\"/pulse/\"]",
+        "slot": "div.feed-shared-update-v2, [data-id^=\"urn:li:activity\"], .occludable-update",
+        "sidebar.root": "aside, .scaffold-layout__aside",
+        "sidebar.adFrame": "iframe[title*=\"advert\" i], iframe[src*=\"/tscp-serving/\"], iframe[src*=\"/ads/\"], iframe[data-ad-banner]",
+        "sidebar.footer": "footer, nav, [role=\"contentinfo\"]",
+        "sidebar.footerLinks": "footer, nav, [role=\"contentinfo\"], a[href*=\"/legal/\"], a[href*=\"/accessibility\"], a[href*=\"about.linkedin.com\"]",
+        "sidebar.headings": "h1, h2, h3, h4, h5, h6, [role=\"heading\"]"
+      },
+      "elementSelectors": {
+        "news": [
+          "#feed-news-module",
+          ".news-module",
+          "aside .feed-follows-module",
+          ".scaffold-layout__aside section:has(.news-module)"
+        ],
+        "ads": [
+          ".ad-banner-container",
+          ".ads-container",
+          ".ad-banner",
+          "iframe[src*=\"/ads/\"]"
+        ],
+        "premium": [
+          ".premium-upsell-link",
+          ".premium-upsell",
+          "a[href*=\"/premium/\"][data-test-premium-upsell]"
+        ],
+        "messaging": [
+          "#msg-overlay",
+          ".msg-overlay-container"
+        ],
+        "promo": [
+          ".artdeco-card.feed-follows-module",
+          ".feed-follows-module"
+        ]
+      }
+    },
+    "instagram": {
+      "selectors": {
+        "post": "main article, article[role=\"presentation\"]",
+        "header": "header",
+        "authorLink": "header a[href^=\"/\"]:not([href*=\"/explore/\"]):not([href*=\"/p/\"]):not([href*=\"/reel/\"])",
+        "caption": "h1, ul li h1 + span, div[role=\"button\"] ~ span",
+        "media": "img[alt], video",
+        "images": "img[src*=\"cdninstagram\"], img[src*=\"fbcdn\"], img[srcset]",
+        "reelLink": "a[href*=\"/reel/\"], a[href*=\"/reels/\"]",
+        "postLink": "a[href*=\"/p/\"], a[href*=\"/reel/\"]"
+      },
+      "elementSelectors": {
+        "stories": [
+          "[data-pagelet=\"story_tray\"]",
+          "div[role=\"menu\"]:has([aria-label^=\"Story by\"])",
+          "div:has(> ul > li button[aria-label^=\"Story by\"])",
+          "div:has(> div > div[role=\"menu\"] [aria-label^=\"Story by\"])"
+        ],
+        "suggestedUsers": [
+          "div:has(> div > a[href=\"/explore/people/\"])",
+          "div:has(> div > div > a[href=\"/explore/people/\"])"
+        ],
+        "exploreTab": [
+          "a[href=\"/explore/\"]"
+        ],
+        "reelsTab": [
+          "a[href=\"/reels/\"]"
+        ],
+        "threads": [
+          "a[href*=\"threads.net\"]",
+          "a[href*=\"threads.com\"]"
+        ]
+      }
+    },
+    "x": {
+      "selectors": {
+        "post": "article[data-testid=\"tweet\"]",
+        "cell": "[data-testid=\"cellInnerDiv\"]",
+        "text": "[data-testid=\"tweetText\"]",
+        "userName": "[data-testid=\"User-Name\"]",
+        "socialContext": "[data-testid=\"socialContext\"]",
+        "photo": "[data-testid=\"tweetPhoto\"] img",
+        "poll": "[data-testid=\"cardPoll\"]",
+        "community": "a[href*=\"/i/communities/\"]",
+        "statusLink": "a[href*=\"/status/\"]",
+        "userCell": "[data-testid=\"UserCell\"]",
+        "homeTabs": "[data-testid=\"primaryColumn\"] [role=\"tablist\"] [role=\"tab\"]"
+      },
+      "elementSelectors": {
+        "trends": [
+          "[aria-label=\"Timeline: Trending now\"]",
+          "[data-testid=\"sidebarColumn\"] section:has([data-testid=\"trend\"])",
+          "[data-testid=\"sidebarColumn\"] [role=\"region\"]:has([data-testid=\"trend\"])"
+        ],
+        "whoToFollow": [
+          "aside[aria-label=\"Who to follow\"]",
+          "[data-testid=\"sidebarColumn\"] aside:has([data-testid=\"UserCell\"])"
+        ],
+        "premium": [
+          "aside[aria-label=\"Subscribe to Premium\"]",
+          "aside[aria-label=\"Premium\"]"
+        ],
+        "premiumNav": [
+          "a[href=\"/i/premium_sign_up\"]",
+          "a[href=\"/i/premium-business\"]"
+        ],
+        "grok": [
+          "a[href=\"/i/grok\"]"
+        ],
+        "grokButton": [
+          "[aria-label=\"Grok actions\"]"
+        ]
+      }
+    }
+  },
+  "labels": {
+    "sponsored": [
+      "sponsored",
+      "promoted",
+      "ad",
+      "paid partnership",
+      "promoted by",
+      "gesponsert",
+      "anzeige",
+      "promocion",
+      "patrocinado",
+      "publicidad",
+      "sponsorise",
+      "publicite",
+      "sponsorizzato",
+      "sponsrad",
+      "gesponsord",
+      "sponsoreret",
+      "sponsoroitu",
+      "sponsorowane",
+      "реклама",
+      "спонсировано",
+      "ممول",
+      "اعلان",
+      "مروج",
+      "スポンサー",
+      "広告",
+      "광고",
+      "赞助内容",
+      "广告"
+    ],
+    "suggested": [
+      "suggested for you",
+      "suggested post",
+      "suggested posts",
+      "suggested",
+      "recommended for you",
+      "recommended",
+      "because you",
+      "you might like",
+      "popular near you",
+      "suggested videos",
+      "vorgeschlagen",
+      "vorschlage fur dich",
+      "sugerencias para ti",
+      "sugerido para ti",
+      "sugerido",
+      "suggestions pour vous",
+      "suggere",
+      "consigliato per te",
+      "مقترح لك",
+      "مقترحات لك",
+      "مقترح",
+      "منشورات مقترحة"
+    ],
+    "peopleSuggestion": [
+      "people you may know",
+      "friend suggestions",
+      "who to follow",
+      "suggested accounts",
+      "people to follow",
+      "personas que quiza conozcas",
+      "personnes que vous pourriez connaitre",
+      "personen, die du kennen konntest",
+      "اشخاص قد تعرفهم",
+      "اقتراحات الاصدقاء",
+      "اشخاص ربما تعرفهم"
+    ],
+    "groupSuggestion": [
+      "your group suggestions",
+      "group suggestions",
+      "suggested groups",
+      "groups you might like",
+      "groups you may like",
+      "grupos sugeridos",
+      "groupes suggeres",
+      "vorgeschlagene gruppen",
+      "اقتراحات المجموعات",
+      "اقتراحات مجموعاتك",
+      "مجموعات مقترحة",
+      "مجموعات قد تعجبك"
+    ],
+    "pageSuggestion": [
+      "suggested pages",
+      "pages you may like",
+      "pages you might like",
+      "paginas sugeridas",
+      "pages suggerees",
+      "صفحات قد تعجبك",
+      "صفحات مقترحة"
+    ],
+    "reels": [
+      "reels",
+      "reels and short videos",
+      "suggested reels",
+      "short videos",
+      "ريلز",
+      "ريلز ومقاطع فيديو قصيرة",
+      "مقاطع ريلز"
+    ],
+    "stories": [
+      "stories",
+      "historias",
+      "histoires",
+      "storys",
+      "القصص",
+      "قصص"
+    ],
+    "repost": [
+      "reposted",
+      "reposted this",
+      "retweeted",
+      "shared this",
+      "reshared",
+      "repost"
+    ],
+    "reaction": [
+      "likes this",
+      "like this",
+      "loves this",
+      "celebrates this",
+      "reacted to this",
+      "finds this insightful",
+      "finds this funny",
+      "supports this",
+      "follows this",
+      "liked"
+    ],
+    "comment": [
+      "commented on this",
+      "replied to this",
+      "commented",
+      "replied"
+    ]
+  }
+}
