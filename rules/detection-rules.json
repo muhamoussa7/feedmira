@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-11-23.7",
+  "revision": "2026-12-01.1",
   "platforms": {
     "facebook": {
       "selectors": {
@@ -175,12 +175,12 @@
     },
     "x": {
       "selectors": {
-        "post": "article[data-testid=\"tweet\"]",
-        "cell": "[data-testid=\"cellInnerDiv\"]",
-        "text": "[data-testid=\"tweetText\"]",
+        "post": "article[data-testid=\"tweet\"], main article:not([data-testid])",
+        "cell": "[data-testid=\"cellInnerDiv\"], main ul > li:not(article li)",
+        "text": "[data-testid=\"tweetText\"], article:not([data-testid]) div[lang]",
         "userName": "[data-testid=\"User-Name\"]",
         "socialContext": "[data-testid=\"socialContext\"]",
-        "photo": "[data-testid=\"tweetPhoto\"] img",
+        "photo": "[data-testid=\"tweetPhoto\"] img, article:not([data-testid]) a[href*=\"/photo/\"] img",
         "poll": "[data-testid=\"cardPoll\"]",
         "community": "a[href*=\"/i/communities/\"]",
         "statusLink": "a[href*=\"/status/\"]",
