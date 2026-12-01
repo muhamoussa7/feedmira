@@ -45,6 +45,18 @@ The extension counts how many posts it checks and how many ads it finds on each 
 
 The bait filter is a set of scored signals, not a language model, so it is free, instant and private. It was tuned on 34 bait posts and 45 normal ones, including hard cases such as real job announcements and technical posts that end with a genuine question. At the default setting it catches 82% of the bait and flags none of the normal posts.
 
+## What broke and what changed because of it
+
+Feeds change their markup without notice, so most of the work after launch is noticing a break, fixing it and making the next one cheaper. Three cases so far:
+
+**X moved its "Ad" label (before 0.8.0).** A user found it, not me, and the only fix was a new build that each person had to reload by hand. That led to two changes in 0.8.0: detection rules became a file that installed copies download on their own, and the popup now warns when a site shows plenty of posts and no ads for a week.
+
+**Facebook drew "Sponsored" as an image (0.8.1 to 0.8.4).** The label had no text, so every text check missed it. The first fix keyed on the label's link, and normal posts turned out to use the same kind of link, so every post was marked Sponsored. The rules file let me pull that check within hours, without a release. The lasting fix follows the SVG to the text it finally draws. Since then each ad fix is tested against a normal post from the same page, not only against the ad.
+
+**X dropped its test attributes (0.8.5 and 0.8.6).** On search results X stopped adding the `data-testid` attributes FeedMira relied on, so no post was recognised. The fix worked in tests, but the user still saw ads: the published rules file was older and put the old selectors back. The extension now ignores a downloaded rules file older than its own, and the rules file is published together with each release.
+
+The full list is in [CHANGELOG.md](CHANGELOG.md).
+
 ## How it is built
 
 - Chrome Manifest V3, written in TypeScript and bundled with esbuild.
