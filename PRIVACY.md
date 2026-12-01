@@ -1,6 +1,6 @@
 # FeedMira privacy policy
 
-Last updated: 23 November 2026
+Last updated: 1 December 2026
 
 FeedMira filters posts in your Facebook, LinkedIn, Instagram, X, YouTube, Reddit and Threads feeds. It does this inside your browser. It has no account, no analytics and no tracking, it runs no server, and it does not sell or share data.
 
