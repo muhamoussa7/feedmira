@@ -2,6 +2,10 @@
 
 Releases of the FeedMira extension. The extension is not on the Chrome Web Store yet. Fixes that only needed new selectors or labels went out as a new revision of [`rules/detection-rules.json`](rules/detection-rules.json), without a release.
 
+## 0.8.8 (7 December 2026)
+
+- X: ads are now detected on conversation pages, where X leaves out the "Ad" label next to the name. FeedMira reads the "Ad from example.com" link under the post's card instead.
+
 ## 0.8.6 (1 December 2026)
 
 - X: ads and posts were not detected on pages that drop X's `data-testid` attributes, first seen on search results. FeedMira now recognises posts on those pages and the "Ad" label, which X draws there as a link to the advertiser's profile.
