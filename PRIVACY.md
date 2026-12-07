@@ -1,6 +1,6 @@
 # FeedMira privacy policy
 
-Last updated: 1 December 2026
+Last updated: 7 December 2026
 
 FeedMira filters posts in your Facebook, LinkedIn, Instagram, X, YouTube, Reddit and Threads feeds. It does this inside your browser. It has no account, no analytics and no tracking, it runs no server, and it does not sell or share data.
 
@@ -26,7 +26,7 @@ FeedMira filters posts in your Facebook, LinkedIn, Instagram, X, YouTube, Reddit
 ## Permissions
 
 - `storage`: saves your settings.
-- `contextMenus`: adds "FeedMira: inspect this item" and "mute this author for 7 days" to the right-click menu.
+- `contextMenus`: adds "mute this author for 7 days" to the right-click menu.
 - `alarms`: schedules the detection rules download.
 - `scripting`: lets FeedMira start on YouTube, Reddit and Threads after you enable them.
 - Access to facebook.com, linkedin.com, instagram.com, x.com and twitter.com: needed to filter those pages.
